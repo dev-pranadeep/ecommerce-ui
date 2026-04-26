@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+<body>
+    <div id="pages">
+
+  <h2>Login</h2>
+  <input id="loginuser" placeholder="Username">
+  <input id="loginpass" type="password" placeholder="Password">
+  <button onclick="login()">Login</button>
+
+  <h2>Signup</h2>
+  <input id="signupuser" placeholder="Username">
+  <input id="signuppass" type="password" placeholder="Password">
+  <button onclick="signup()">Signup</button>
+
+  <p id="msg"></p>
+</div>
+  <header>
+  <h1 class="text-center text-indigo-600 text-5xl mb-5">My Store</h1>
+</header>
+    <section class="banner text-center text-3xl  w-full bg-gray-200 py-10">
+        <img src="" >
+        <div class="max-w-xs mx-auto p-6 bg-yellow-200 rounded-xl ">
+  <h2> Sale Ends In:</h2>
+  <h3 id="timer"></h3>
+  </div>
+</section>
+    <div id="container" class="flex justify-center text-center">  
+    </div>
+   
+
+<p id="result"></p>
+    <footer style="background-color: gray;">
+        <p style="text-align: center;">&copy;2026</p>
+    </footer>
+    <script src="./script.js"></script>
+</body>
+</html>
